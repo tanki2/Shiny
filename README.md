@@ -49,11 +49,9 @@ Install Violentmonkey, open [Shiny.user.js](Shiny.user.js) and click **Raw**.
 
 Use one or the other, not both.
 
-## Does it affect the game? Can I get banned?
+## Does it affect the game?
 
 **Gameplay:** no. It changes how tanks look on your screen and nothing else. No aiming help, no automation, no change to speed, damage or protection.
-
-**Ban:** we think the risk is low, but it isn't zero. Shiny only changes looks, and other visual themes for the game are shared openly. Still, it isn't approved by Tanki Online, whose [game rules](https://tankionline.com/en/rules) restrict third-party software. Use it at your own risk.
 
 **FPS:** it's lightweight and ran steadily on the author's PC. Yours may differ; Alt + M lets you compare.
 
