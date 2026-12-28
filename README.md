@@ -59,4 +59,4 @@ Use one or the other, not both.
 
 Copyright (c) 2026 tanki2. [PolyForm Strict 1.0.0](LICENSE.md): free for personal, non-commercial use. No redistributing, no modified versions.
 
-Unofficial fan project, not affiliated with or endorsed by Tanki Online.
+Not affiliated with or endorsed by Tanki Online.
