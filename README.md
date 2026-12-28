@@ -53,7 +53,7 @@ Use one or the other, not both.
 
 **Gameplay:** no. It changes how tanks look on your screen and nothing else. No aiming help, no automation, no change to speed, damage or protection.
 
-**Ban:** possible, and nobody can promise otherwise. Tanki Online's [game rules](https://tankionline.com/en/rules) restrict third-party software, and the wording is broad enough to cover visual mods. Shiny isn't approved by the game. Use it at your own risk, and don't use it on an account you can't afford to lose.
+**Ban:** we think the risk is low, but it isn't zero. Shiny only changes looks, and other visual themes for the game are shared openly. Still, it isn't approved by Tanki Online, whose [game rules](https://tankionline.com/en/rules) restrict third-party software. Use it at your own risk.
 
 **FPS:** it's lightweight and ran steadily on the author's PC. Yours may differ; Alt + M lets you compare.
 
