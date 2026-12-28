@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Shiny (unofficial)",
+  "version": "1.0.0",
+  "author": "tanki2",
+  "description": "Showroom gloss on tanks and guns in Tanki Online. Visual only.",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.tankionline.com/*"
+      ],
+      "js": [
+        "shine.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
